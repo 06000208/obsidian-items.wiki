@@ -1,1 +1,1 @@
-This wiki is only used for listing resources, guides, projects, tools, etc. relevant to Obsidian and obsidian development for right now
+This wiki is only used for listing resources, guides, projects, tools, etc. relevant to Obsidian and obsidian development for right now, see the [Resources](https://github.com/06000208/obsidian-items/wiki/Resources) page
