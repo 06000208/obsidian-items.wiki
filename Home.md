@@ -1,20 +1,19 @@
 # Wiki
 
-This wiki is only used for listing resources, guides, projects, tools, etc. for the moment.
+This wiki is only used for listing links, resources, guides, projects, tools, etc. relevant to Obsidian and obsidian development for the moment.
 
-# Obsidian Resources
+### Official Resources
 
-## Official
-
+- [Obsidian](https://obsidian.md/)
+- [Obsidian Forum](https://forum.obsidian.md)
+- [Obsidian Help Vault](https://help.obsidian.md/Index)
 - [Obsidian API](https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts) (Documentation via typings)
 - [Obsidian Sample Plugin](https://github.com/obsidianmd/obsidian-sample-plugin) 
 - [Third Party Plugins](https://help.obsidian.md/Advanced+topics/Third-party+plugins) (Obsidian Help Vault)
-- [Obsidian Help Vault](https://help.obsidian.md/Index)
-- [Obsidian Forum](https://forum.obsidian.md/
 
-## Community
+### Community Resources
 
-### Development Resources
+#### Development Resources
 
 - [Plugin Docs](https://marcus.se.net/obsidian-plugin-docs/) by Marcus Olsson (API Guides)
 - [Plugins mini FAQ](https://forum.obsidian.md/t/plugins-mini-faq/7737) by argentum
@@ -23,12 +22,12 @@ This wiki is only used for listing resources, guides, projects, tools, etc. for 
 - [How to Style Obsidian](https://publish.obsidian.md/hub/09+-+Digital+Garden/09.02+-+How+To/Guides/Themes/How+to+Style+Obsidian) by Ryan J.A. Murphy
 - [What tools and libraries are used in Obsidian?](https://konhi.me/obsidian-stack.html) by konhi
 
-### Tools
+#### Tools
 
 - [Obsidian Tools](https://github.com/obsidian-tools/obsidian-tools)
 - [Hot Reload plugin](https://forum.obsidian.md/t/plugin-release-for-developers-hot-reload-the-plugin-s-youre-developing/12185) by pjeby (Forum Post) & [Repository](https://github.com/pjeby/hot-reload) 
 
-### Projects & Vaults
+#### Projects & Vaults
 
 - [Obsidian Hub](https://publish.obsidian.md/hub/README) (Published) & [Repository](https://github.com/obsidian-community/obsidian-hub)
   - [Obsidian Theme Dev Vault](https://github.com/obsidian-community/theme-dev-vault)
