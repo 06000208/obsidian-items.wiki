@@ -1,5 +1,3 @@
-# Wiki
-
 This wiki is only used for listing links, resources, guides, projects, tools, etc. relevant to Obsidian and obsidian development for the moment.
 
 ### Official Resources
