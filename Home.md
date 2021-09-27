@@ -11,8 +11,6 @@ This wiki is only used for listing links, resources, guides, projects, tools, et
 
 ### Community Resources
 
-- [Obsidian Roundup](https://obsidianroundup.org/) by Eleanor Konik
-
 #### Development Resources
 
 - [Plugin Docs](https://marcus.se.net/obsidian-plugin-docs/) by Marcus Olsson (API Guides)
@@ -29,6 +27,7 @@ This wiki is only used for listing links, resources, guides, projects, tools, et
 
 #### Projects & Vaults
 
+- [Obsidian Roundup](https://obsidianroundup.org/) by Eleanor Konik
 - [Obsidian Hub](https://publish.obsidian.md/hub/README) (Published) & [Repository](https://github.com/obsidian-community/obsidian-hub)
   - [Obsidian Theme Dev Vault](https://github.com/obsidian-community/theme-dev-vault)
 - [kmaasrud/awesome-obsidian](https://github.com/kmaasrud/awesome-obsidian)
