@@ -17,7 +17,7 @@ This wiki is only used for listing resources, guides, projects, tools, etc. rele
 - [Plugin Docs](https://marcus.se.net/obsidian-plugin-docs/) by Marcus Olsson (API Guides)
 - [Plugins mini FAQ](https://forum.obsidian.md/t/plugins-mini-faq/7737) by argentum
 - [Unofficial API FAQ](https://liamca.in/Obsidian/API+FAQ/index) by Liam Cain
-- [List of available icons](https://forum.obsidian.md/t/list-of-available-icons-for-component-seticon/16332/4)
+- [List of available icons](https://forum.obsidian.md/t/list-of-available-icons-for-component-seticon/16332/4) by denolehov and SV#9299, mirrored to forum by rpcm
 - [How to Style Obsidian](https://publish.obsidian.md/hub/09+-+Digital+Garden/09.02+-+How+To/Guides/Themes/How+to+Style+Obsidian) by Ryan J.A. Murphy
 - [Obsidian CSS Guide](https://publish.obsidian.md/reggienotes/_Notes/Quickstart+CSS+Guide/010+Obsidian+CSS+Themes) by Reggie#8349
 - [What tools and libraries are used in Obsidian?](https://konhi.me/obsidian-stack.html) by konhi
