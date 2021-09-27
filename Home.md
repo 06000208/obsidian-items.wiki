@@ -1,1 +1,1 @@
-temp
+At the moment this wiki is only used for listing [resources](https://github.com/06000208/obsidian-items/wiki/Resources) relevant to obsidian or obsidian development, but in the future it will be a number of guides and details on the plugin and how it works.
