@@ -11,6 +11,8 @@ This wiki is only used for listing links, resources, guides, projects, tools, et
 
 ### Community Resources
 
+- [Obsidian Roundup](https://obsidianroundup.org/) by Eleanor Konik
+
 #### Development Resources
 
 - [Plugin Docs](https://marcus.se.net/obsidian-plugin-docs/) by Marcus Olsson (API Guides)
