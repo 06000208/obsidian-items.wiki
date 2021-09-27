@@ -1,4 +1,4 @@
-This wiki is only used for listing links, resources, guides, projects, tools, etc. relevant to Obsidian and obsidian development for the moment.
+This wiki is only used for listing resources, guides, projects, tools, etc. relevant to Obsidian and obsidian development for right now.
 
 ### Official Resources
 
@@ -8,6 +8,7 @@ This wiki is only used for listing links, resources, guides, projects, tools, et
 - [Obsidian API](https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts) (Documentation via typings)
 - [Obsidian Sample Plugin](https://github.com/obsidianmd/obsidian-sample-plugin) 
 - [Third Party Plugins](https://help.obsidian.md/Advanced+topics/Third-party+plugins) (Obsidian Help Vault)
+- [Obsidian October 2021](https://publish.obsidian.md/hub/11+-+Events/Obsidian+October+2021)
 
 ### Community Resources
 
@@ -18,6 +19,7 @@ This wiki is only used for listing links, resources, guides, projects, tools, et
 - [Unofficial API FAQ](https://liamca.in/Obsidian/API+FAQ/index) by Liam Cain
 - [List of available icons](https://forum.obsidian.md/t/list-of-available-icons-for-component-seticon/16332/4)
 - [How to Style Obsidian](https://publish.obsidian.md/hub/09+-+Digital+Garden/09.02+-+How+To/Guides/Themes/How+to+Style+Obsidian) by Ryan J.A. Murphy
+- [Obsidian CSS Guide](https://publish.obsidian.md/reggienotes/_Notes/Quickstart+CSS+Guide/010+Obsidian+CSS+Themes) by Reggie#8349
 - [What tools and libraries are used in Obsidian?](https://konhi.me/obsidian-stack.html) by konhi
 
 #### Tools
