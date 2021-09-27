@@ -13,20 +13,21 @@ This wiki is only used for listing resources, guides, projects, tools, etc. for 
 
 ### Community Resources
 
-- [Marcus Olsson's Plugin Docs](https://marcus.se.net/obsidian-plugin-docs/) (API Guides)
-- [argentum's Plugins mini FAQ](https://forum.obsidian.md/t/plugins-mini-faq/7737)
-- [Liam Cain's Unofficial API FAQ](https://liamca.in/Obsidian/API+FAQ/index)
+- [Plugin Docs](https://marcus.se.net/obsidian-plugin-docs/) by Marcus Olsson (API Guides)
+- [Plugins mini FAQ](https://forum.obsidian.md/t/plugins-mini-faq/7737) by argentum
+- [Unofficial API FAQ](https://liamca.in/Obsidian/API+FAQ/index) by Liam Cain
 - [List of available icons](https://forum.obsidian.md/t/list-of-available-icons-for-component-seticon/16332/4)
-- [Ryan J.A. Murphy's How to Style Obsidian](https://publish.obsidian.md/hub/09+-+Digital+Garden/09.02+-+How+To/Guides/Themes/How+to+Style+Obsidian)
-- [What tools and libraries are used in Obsidian?](https://konhi.me/obsidian-stack.html)
+- [How to Style Obsidian](https://publish.obsidian.md/hub/09+-+Digital+Garden/09.02+-+How+To/Guides/Themes/How+to+Style+Obsidian) by Ryan J.A. Murphy
+- [What tools and libraries are used in Obsidian?](https://konhi.me/obsidian-stack.html) by konhi
 
 ### Community Tools
 
 - [Obsidian Tools](https://github.com/obsidian-tools/obsidian-tools)
-- [pjeby's Hot Reload plugin](https://forum.obsidian.md/t/plugin-release-for-developers-hot-reload-the-plugin-s-youre-developing/12185) (Forum Post) & [Repository](https://github.com/pjeby/hot-reload)
+- [Hot Reload plugin](https://forum.obsidian.md/t/plugin-release-for-developers-hot-reload-the-plugin-s-youre-developing/12185) by pjeby (Forum Post) & [Repository](https://github.com/pjeby/hot-reload) 
 
 ### Community Projects & Vaults
 
 - [Obsidian Hub](https://publish.obsidian.md/hub/README) (Published) & [Repository](https://github.com/obsidian-community/obsidian-hub)
   - [Obsidian Theme Dev Vault](https://github.com/obsidian-community/theme-dev-vault)
 - [kmaasrud/awesome-obsidian](https://github.com/kmaasrud/awesome-obsidian)
+- [Obsidian Community List](https://github.com/konhi/obsidian-community-list) by konhi
