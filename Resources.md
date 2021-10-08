@@ -26,6 +26,7 @@
 
 - [Obsidian Tools](https://github.com/obsidian-tools/obsidian-tools)
 - [Hot Reload plugin](https://forum.obsidian.md/t/plugin-release-for-developers-hot-reload-the-plugin-s-youre-developing/12185) by pjeby (Forum Post) & [Repository](https://github.com/pjeby/hot-reload) 
+- [Beta Reviewer's Auto-update](https://github.com/TfTHacker/obsidian42-brat) plugin
 
 #### Projects & Vaults
 
