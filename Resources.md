@@ -6,7 +6,7 @@
 - [Obsidian API](https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts) (Documentation via typings)
 - [Obsidian Sample Plugin](https://github.com/obsidianmd/obsidian-sample-plugin) 
 - [Third Party Plugins](https://help.obsidian.md/Advanced+topics/Third-party+plugins) (Obsidian Help Vault)
-- [Obsidian October 2021](https://publish.obsidian.md/hub/11+-+Events/Obsidian+October+2021)
+- [Obsidian October 2021](https://publish.obsidian.md/hub/01+-+Community/Events/Obsidian+October+2021)
 
 ### Community Resources
 
@@ -16,14 +16,21 @@
 - [Plugins mini FAQ](https://forum.obsidian.md/t/plugins-mini-faq/7737) by argentum
 - [Unofficial API FAQ](https://liamca.in/Obsidian/API+FAQ/index) by Liam Cain
 - [List of available icons](https://forum.obsidian.md/t/list-of-available-icons-for-component-seticon/16332/4) by Licat, denolehov, and SV#9299, mirrored to forum by rpcm
-- [Dataview Documentation](https://blacksmithgu.github.io/obsidian-dataview/)
 - [Obsidian Style Settings](https://github.com/mgmeyers/obsidian-style-settings)
-- [How to Style Obsidian](https://publish.obsidian.md/hub/09+-+Digital+Garden/09.02+-+How+To/Guides/Themes/How+to+Style+Obsidian) by Ryan J.A. Murphy
+- Obsidian Hub
+  - [Controlling Obsidian via a Third Party App](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/Controlling+Obsidian+via+a+Third-party+App)
+  - [How to Style Obsidian](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/How+to+Style+Obsidian) by Ryan J.A. 
+Murphy
+  - [Resources and Guides for Plugin Developers](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/Resources+and+Guides+for+Plugin+Developers)
+  - [Resources and Guides for Theme Designers](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/Resources+and+Guides+for+Theme+Designers)
 - [Obsidian CSS Guide](https://publish.obsidian.md/reggienotes/_Notes/Quickstart+CSS+Guide/010+Obsidian+CSS+Themes) by Reggie#8349
 - [What tools and libraries are used in Obsidian?](https://konhi.me/obsidian-stack.html) by konhi
 
-#### Tools
+#### Tools/Plugins
 
+- [Dataview Documentation](https://blacksmithgu.github.io/obsidian-dataview/)
+  - [Developing against dataview]()
+- [Metadata Extractor](https://github.com/kometenstaub/metadata-extractor)
 - [Obsidian Tools](https://github.com/obsidian-tools/obsidian-tools)
 - [Hot Reload plugin](https://forum.obsidian.md/t/plugin-release-for-developers-hot-reload-the-plugin-s-youre-developing/12185) by pjeby (Forum Post) & [Repository](https://github.com/pjeby/hot-reload) 
 - [Beta Reviewer's Auto-update](https://github.com/TfTHacker/obsidian42-brat) plugin
