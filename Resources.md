@@ -16,7 +16,6 @@
 - [Plugins mini FAQ](https://forum.obsidian.md/t/plugins-mini-faq/7737) by argentum
 - [Unofficial API FAQ](https://liamca.in/Obsidian/API+FAQ/index) by Liam Cain
 - [List of available icons](https://forum.obsidian.md/t/list-of-available-icons-for-component-seticon/16332/4) by Licat, denolehov, and SV#9299, mirrored to forum by rpcm
-- [Obsidian Style Settings](https://github.com/mgmeyers/obsidian-style-settings)
 - Obsidian Hub
   - [Controlling Obsidian via a Third Party App](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/Controlling+Obsidian+via+a+Third-party+App)
   - [How to Style Obsidian](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/How+to+Style+Obsidian) by Ryan J.A. 
@@ -28,6 +27,7 @@ Murphy
 
 #### Tools/Plugins
 
+- [Obsidian Style Settings](https://github.com/mgmeyers/obsidian-style-settings)
 - [Dataview Documentation](https://blacksmithgu.github.io/obsidian-dataview/)
   - [Developing against dataview]()
 - [Metadata Extractor](https://github.com/kometenstaub/metadata-extractor)
