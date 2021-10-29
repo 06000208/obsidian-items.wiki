@@ -22,7 +22,7 @@
 - [How to Style Obsidian](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/How+to+Style+Obsidian) by Ryan J.A. 
 Murphy
 
-#### Third party plugins/tools
+#### Development Plugins/Projects
 
 - [Obsidian Style Settings](https://github.com/mgmeyers/obsidian-style-settings)
 - [Dataview Documentation](https://blacksmithgu.github.io/obsidian-dataview/)
@@ -33,7 +33,7 @@ Murphy
 - [Beta Reviewer's Auto-update](https://github.com/TfTHacker/obsidian42-brat) plugin
 - [Obsidian Theme Dev Vault](https://github.com/obsidian-community/theme-dev-vault)
 
-#### Projects & Other Lists
+#### Obsidian Projects & Other Lists
 
 - [Obsidian Roundup](https://obsidianroundup.org/) by Eleanor Konik
 - [Obsidian Hub](https://publish.obsidian.md/hub/README) (Published) & [Repository](https://github.com/obsidian-community/obsidian-hub)
