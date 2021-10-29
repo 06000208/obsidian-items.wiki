@@ -30,6 +30,7 @@ Murphy
 - [Obsidian Style Settings](https://github.com/mgmeyers/obsidian-style-settings)
 - [Dataview Documentation](https://blacksmithgu.github.io/obsidian-dataview/)
   - [Developing against dataview]()
+- [Icon Swapper](https://github.com/mgmeyers/obsidian-icon-swapper)
 - [Metadata Extractor](https://github.com/kometenstaub/metadata-extractor)
 - [Obsidian Tools](https://github.com/obsidian-tools/obsidian-tools)
 - [Hot Reload plugin](https://forum.obsidian.md/t/plugin-release-for-developers-hot-reload-the-plugin-s-youre-developing/12185) by pjeby (Forum Post) & [Repository](https://github.com/pjeby/hot-reload) 
