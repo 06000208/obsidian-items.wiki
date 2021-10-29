@@ -1,4 +1,4 @@
-# Official
+## Official
 
 - [Obsidian](https://obsidian.md/)
 - [Obsidian Forum](https://forum.obsidian.md)
@@ -8,7 +8,7 @@
 - [Third Party Plugins](https://help.obsidian.md/Advanced+topics/Third-party+plugins) (Obsidian Help Vault)
 - [Obsidian October 2021](https://publish.obsidian.md/hub/01+-+Community/Events/Obsidian+October+2021)
 
-# Community
+## Community
 
 #### Development Resources
 
